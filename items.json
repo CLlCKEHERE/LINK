@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "no": 1,
+    "title": "삼양 불닭볶음면",
+    "date": "2026-12-28",
+    "items": [
+      {
+        "title": "삼양 불닭볶음면 140g, 10개",
+        "link": "https://link.coupang.com/a/jQrTM1j7y8",
+        "shop": "coupang",
+        "thumb": "t/1-1.jpg"
+      },
+      {
+        "title": "삼양 불닭볶음면 140g, 20개",
+        "link": "https://link.coupang.com/a/jQrVzIdOa4",
+        "shop": "coupang",
+        "thumb": "t/1-2.jpg"
+      }
+    ]
+  },
+  {
+    "no": 2,
+    "title": "머랭롤",
+    "date": "2026-12-28",
+    "items": [
+      {
+        "title": "머랭 롤 케이크, 160g, 2개",
+        "link": "https://link.coupang.com/a/jQr1AXdgbY",
+        "shop": "coupang",
+        "thumb": "t/2-1.jpg"
+      }
+    ]
+  },
+  {
+    "no": 3,
+    "title": "해태 허니버터칩 청양트러플맛",
+    "date": "2026-12-28",
+    "items": [
+      {
+        "title": "해태 허니버터칩 오리지널 60g + 청양트러플맛 60g, 3세트",
+        "link": "https://link.coupang.com/a/jQr7uKtWKG",
+        "shop": "coupang",
+        "thumb": "t/3-1.jpg"
+      },
+      {
+        "title": "해태제과 허니버터칩, 60g, 4개",
+        "link": "https://link.coupang.com/a/jQr99Yye7M",
+        "shop": "coupang",
+        "thumb": "t/3-2.jpg"
+      }
+    ]
+  }
+]

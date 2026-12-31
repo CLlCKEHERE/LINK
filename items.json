@@ -89,5 +89,44 @@
         "thumb": "t/7-1.jpg"
       }
     ]
+  },
+  {
+    "no": 8,
+    "title": "오리온 촉촉한 황치즈칩 세트",
+    "date": "2026-12-31",
+    "items": [
+      {
+        "title": "오리온 촉촉한 황치즈칩 320G + 황치즈 쿠키 256G 세트, 576g, 1세트",
+        "link": "https://link.coupang.com/a/jUhGU2uCPI",
+        "shop": "coupang",
+        "thumb": "t/8-1.jpg"
+      }
+    ]
+  },
+  {
+    "no": 9,
+    "title": "롯데 빼빼로 초코필드",
+    "date": "2026-12-31",
+    "items": [
+      {
+        "title": "롯데웰푸드 빼빼로 초코필드, 53g, 10개",
+        "link": "https://link.coupang.com/a/jUhLmxVd4S",
+        "shop": "coupang",
+        "thumb": "t/9-1.jpg"
+      }
+    ]
+  },
+  {
+    "no": 10,
+    "title": "구운 코코넛칩",
+    "date": "2026-12-31",
+    "items": [
+      {
+        "title": "구운 코코넛칩, 50g, 5개",
+        "link": "https://link.coupang.com/a/jUhNAesbrU",
+        "shop": "coupang",
+        "thumb": "t/10-1.jpg"
+      }
+    ]
   }
 ]
